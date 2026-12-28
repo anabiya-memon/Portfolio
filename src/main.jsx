@@ -28,7 +28,7 @@ const projects = [
     desc: "A language-learning experience designed to help people connect, practise communication, and build confidence across languages.",
     stack: ["React", "JavaScript", "Web App"],
     theme: "lingo", visual: "MEETLINGO", sub: "MEET · SPEAK · CONNECT",
-    link: "https://meet-lingo-7gf3vfo8f-anabia-memons-projects.vercel.app/", live: true
+    link: "https://meet-lingo.vercel.app/", live: true
   }
 ];
 
